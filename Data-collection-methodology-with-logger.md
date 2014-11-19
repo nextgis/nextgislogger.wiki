@@ -6,7 +6,7 @@
 
 ##Logging
 
-If you just started:
+If you just started (at the first station):
 
 1. Wait for the train at the very center of the station.
 
