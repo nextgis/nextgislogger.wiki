@@ -12,15 +12,15 @@ If you just started:
 
 2. Before train stops, press <code>Start logger</code>
 
-3a. Start entering station name and select <code>Station name 1</code>. Hit <code>Mark</code> after train stops completely.
+3 Start entering station name and select <code>Station name 1</code>. Hit <code>Mark</code> after train stops completely.
 
-4a. Enter the train, start entering station name and select <code>Station name 2</code>. Hit <code>Mark</code> when train starts moving.
+4 Enter the train, start entering station name and select <code>Station name 2</code>. Hit <code>Mark</code> when train starts moving.
 
 If you continue from the previous station: 
 
-3b. Start entering station name and select <code>Station name 1</code>. Hit <code>Mark</code> after train stops completely.
+3 Start entering station name and select <code>Station name 1</code>. Hit <code>Mark</code> after train stops completely.
 
-4b. Start entering station name and select <code>Station name 2</code>. Hit <code>Mark</code> when train starts moving.
+4 Start entering station name and select <code>Station name 2</code>. Hit <code>Mark</code> when train starts moving.
 
 5. Start entering station name and select <code>Station name 3</code>. Wait for train to pass the end of the station. Hit <code>Mark</code> right after that.
 
