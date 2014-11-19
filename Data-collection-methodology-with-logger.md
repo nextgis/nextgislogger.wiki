@@ -10,7 +10,7 @@
 
 2. After train stops, press <code>Start logger</code>
 
-3. Immediately after that start entering station name and select <code>Station name 1</code>. Hit <code>Mark</code>.
+3. Immediately after train stops start entering station name and select <code>Station name 1</code>. Hit <code>Mark</code>.
 
 4. Enter the train, start entering station name and select <code>Station name 2</code>. Hit <code>Mark</code>.
 
@@ -18,5 +18,5 @@
 
 6. Start entering station name and select <code>Station name 4</code>. Wait for train to pass the start of the next station. Hit <code>Mark</code> right after that.
 
-7. Repeat from 2.
+7. Repeat from 3.
 
