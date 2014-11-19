@@ -6,18 +6,26 @@
 
 ##Logging
 
+If you just started:
+
 1. Wait for the train at the very center of the station.
 
 2. Before train stops, press <code>Start logger</code>
 
-3. Start entering station name and select <code>Station name 1</code>. Hit <code>Mark</code> after train stops completely.
+3a. Start entering station name and select <code>Station name 1</code>. Hit <code>Mark</code> after train stops completely.
 
-4. Enter the train, start entering station name and select <code>Station name 2</code>. Hit <code>Mark</code> when train starts moving.
+4a. Enter the train, start entering station name and select <code>Station name 2</code>. Hit <code>Mark</code> when train starts moving.
+
+If you continue from the previous station: 
+
+3b. Start entering station name and select <code>Station name 1</code>. Hit <code>Mark</code> after train stops completely.
+
+4b. Start entering station name and select <code>Station name 2</code>. Hit <code>Mark</code> when train starts moving.
 
 5. Start entering station name and select <code>Station name 3</code>. Wait for train to pass the end of the station. Hit <code>Mark</code> right after that.
 
 6. Start entering next station name and select <code>Next station name 4</code>. Wait for train to pass the start of the next station. Hit <code>Mark</code> right after that.
 
-7. Repeat from 3.
+7. Repeat from 3b.
 
 ![](http://m-d.me/img/ss/20141119-1af-22kb.jpg)
