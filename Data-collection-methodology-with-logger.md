@@ -1,0 +1,22 @@
+##Preparation
+
+1. Download and install latest APK
+
+2. Download and copy to device's sdcard categories.csv (msk, spb, ekb, kzn, vog)
+
+##Logging
+
+1. Wait for the train at the very center of the station.
+
+2. After train stops, press <code>Start logger</code>
+
+3. Immediately after that start entering station name and select <code>Station name 1</code>. Hit <code>Mark</code>.
+
+4. Enter the train, start entering station name and select <code>Station name 2</code>. Hit <code>Mark</code>.
+
+5. Start entering station name and select <code>Station name 3</code>. Wait for train to pass the end of the station. Hit <code>Mark</code> right after that.
+
+6. Start entering station name and select <code>Station name 4</code>. Wait for train to pass the start of the next station. Hit <code>Mark</code> right after that.
+
+7. Repeat from 2.
+
