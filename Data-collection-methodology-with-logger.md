@@ -8,15 +8,15 @@
 
 1. Wait for the train at the very center of the station.
 
-2. After train stops, press <code>Start logger</code>
+2. Before train stops, press <code>Start logger</code>
 
-3. Immediately after train stops start entering station name and select <code>Station name 1</code>. Hit <code>Mark</code>.
+3. Start entering station name and select <code>Station name 1</code>. Hit <code>Mark</code> after train stops completely.
 
-4. Enter the train, start entering station name and select <code>Station name 2</code>. Hit <code>Mark</code>.
+4. Enter the train, start entering station name and select <code>Station name 2</code>. Hit <code>Mark</code> when train starts moving.
 
 5. Start entering station name and select <code>Station name 3</code>. Wait for train to pass the end of the station. Hit <code>Mark</code> right after that.
 
-6. Start entering station name and select <code>Station name 4</code>. Wait for train to pass the start of the next station. Hit <code>Mark</code> right after that.
+6. Start entering next station name and select <code>Next station name 4</code>. Wait for train to pass the start of the next station. Hit <code>Mark</code> right after that.
 
 7. Repeat from 3.
 
