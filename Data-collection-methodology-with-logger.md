@@ -20,3 +20,4 @@
 
 7. Repeat from 3.
 
+![](http://m-d.me/img/ss/20141119-1af-22kb.jpg)
