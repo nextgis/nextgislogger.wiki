@@ -26,6 +26,6 @@ If you continue from the previous station:
 
 6. Start entering next station name and select <code>Next station name 4</code>. Wait for train to pass the start of the next station. Hit <code>Mark</code> right after that.
 
-7. Repeat from 3b.
+7. Repeat from 1.
 
 ![](http://m-d.me/img/ss/20141119-1af-22kb.jpg)
