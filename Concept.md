@@ -1,4 +1,4 @@
-**GSM Logger is a productive logger for GSM signal ;)**
+**GSM Logger is a productive logger for GSM/3G signal and some sensors**
 
 GSM Logger has two loggers:
 
