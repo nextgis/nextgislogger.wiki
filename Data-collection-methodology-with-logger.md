@@ -28,4 +28,18 @@ If you continue from the previous station:
 
 7. Repeat from 1.
 
+On exit:
+
+4. Exit the train after capturing <code>Station name 1</code>.
+
+5. On exit, start entering station name and select <code>Station name 2</code>. Wait until the doors are closed.  Hit <code>Mark</code> when train starts moving.
+
+6. <code>Stop logger</code>
+
+##Notes
+
+* Logger should be started before the first mark
+* Logger should be stopped after the last mark
+* Data is being collected only while in the train
+
 ![](http://m-d.me/img/ss/20141119-1af-22kb.jpg)
