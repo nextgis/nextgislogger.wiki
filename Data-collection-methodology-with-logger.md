@@ -2,7 +2,7 @@
 
 1. Download and install latest APK (currently [1.1.2](https://www.dropbox.com/s/gfzsuwapbpp28wp/GSM-Logger-1.1.2.apk?dl=0))
 
-2. Download and copy to device's sdcard categories.csv (msk, spb, ekb, kzn, vog)
+2. Download and copy to device's sdcard categories.csv ([msk](https://gist.github.com/simgislab/c176975ef43444c103f8), spb, ekb, kzn, vog)
 
 ##Logging
 
