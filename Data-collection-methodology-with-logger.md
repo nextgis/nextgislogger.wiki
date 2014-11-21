@@ -12,27 +12,27 @@ If you just started (at the first station):
 
 2. Before train stops, press <code>Start logger</code>
 
-3. Start entering station name and select <code>Station name 1</code>. Hit <code>Mark</code> after train stops completely.
+3. Start entering station name and select <code>Station name 2</code>. Hit <code>Mark</code> after train stops completely.
 
-4. Enter the train, start entering station name and select <code>Station name 2</code>. Hit <code>Mark</code> when train starts moving.
+4. Enter the train, start entering station name and select <code>Station name 3</code>. Hit <code>Mark</code> when train starts moving.
 
-If you continue from the previous station: 
+If you continue from the previous station and entering next: 
 
-3. Start entering station name and select <code>Station name 1</code>. Hit <code>Mark</code> after train stops completely.
+3. Start entering next station name and select <code>Next station name 1</code>. Wait for train to pass the start of the next station. Hit <code>Mark</code> right after that.
 
-4. Start entering station name and select <code>Station name 2</code>. Hit <code>Mark</code> when train starts moving.
+4. Start entering station name and select <code>Station name 2</code>. Hit <code>Mark</code> after train stops completely.
 
-5. Start entering station name and select <code>Station name 3</code>. Wait for train to pass the end of the station. Hit <code>Mark</code> right after that.
+5. Start entering station name and select <code>Station name 3</code>. Hit <code>Mark</code> when train starts moving.
 
-6. Start entering next station name and select <code>Next station name 4</code>. Wait for train to pass the start of the next station. Hit <code>Mark</code> right after that.
+6. Start entering station name and select <code>Station name 4</code>. Wait for train to pass the end of the station. Hit <code>Mark</code> right after that.
 
-7. Repeat from 1.
+7. Repeat from 3.
 
 On exit:
 
-4. Exit the train after capturing <code>Station name 1</code>.
+4. Exit the train after full stop and capturing <code>Station name 2</code>.
 
-5. On exit, start entering station name and select <code>Station name 2</code>. Wait until the doors are closed.  Hit <code>Mark</code> when train starts moving.
+5. On exit, start entering station name and select <code>Station name 3</code>. Wait until the doors are closed.  Hit <code>Mark</code> when train starts moving.
 
 6. <code>Stop logger</code>
 
