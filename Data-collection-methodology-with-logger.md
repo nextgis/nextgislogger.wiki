@@ -10,9 +10,11 @@ The log in being written at the background continuosly.
 
 Logger is started before and finished after any marks are captured.
 
+##Marking
+
 ![](http://m-d.me/img/ss/20141121-535-29kb.jpg)
 
-##Marking
+Three marks are captured for the start station (2,3,4), three marks for the destination (1,2,3) and 4 for intermediate.
 
 ###At the start station
 
