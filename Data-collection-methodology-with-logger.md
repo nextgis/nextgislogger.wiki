@@ -2,7 +2,7 @@
 
 1. Download and install latest APK (currently [1.1.3](https://www.dropbox.com/s/zqxd81y22t4ryig/GSM-Logger-1.1.3.apk?dl=0))
 
-2. Download and copy to device's sdcard categories.csv ([msk](https://gist.github.com/simgislab/c176975ef43444c103f8), spb, ekb, kzn, vog). You can use this [script](https://gist.github.com/simgislab/eef8efbf8a76e2d9212e).
+2. Download and copy to device's sdcard categories.csv ([msk](https://gist.github.com/simgislab/c176975ef43444c103f8), [spb](https://gist.github.com/simgislab/a4be32313d62ec7e4dc9), ekb, kzn, vog). You can use this [script](https://gist.github.com/simgislab/eef8efbf8a76e2d9212e).
 
 3. If it is enabled, turn off "Use linear accelerometer" in Settings.
 
