@@ -18,17 +18,13 @@ Three marks are captured for the start station (2,3,4), three marks for the dest
 
 ###At the start station
 
-1. Wait for the train at the very center of the station.
+1. Wait for the train at the center of the station.
 
-2. Before train stops, press <code>Start logger</code>
+2. Enter the train, start entering station name and select <code>Station name 3</code>. Hit <code>Mark</code> when train starts moving.
 
-3. Start entering station name and select <code>Station name 2</code>. Hit <code>Mark</code> after train stops completely.
+3. Start entering station name and select <code>Station name 4</code>. Wait for train to pass the end of the station. Hit <code>Mark</code> right after that.
 
-4. Enter the train, start entering station name and select <code>Station name 3</code>. Hit <code>Mark</code> when train starts moving.
-
-5. Start entering station name and select <code>Station name 4</code>. Wait for train to pass the end of the station. Hit <code>Mark</code> right after that.
-
-6. Go to next section
+4. Go to next section
 
 ###At the intermediate stations
 
@@ -46,11 +42,11 @@ Three marks are captured for the start station (2,3,4), three marks for the dest
 
 1. Start entering next station name and select <code>Next station name 1</code>. Wait for train to pass the start of the next station. Hit <code>Mark</code> right after that.
 
-2. Exit the train after full stop and capturing <code>Station name 2</code>.
+2. Wait until full stop, capture <code>Station name 2</code>.
 
-3. On exit, start entering station name and select <code>Station name 3</code>. Wait until the doors are closed.  Hit <code>Mark</code> when train starts moving.
+3. <code>Stop logger</code>
 
-4. <code>Stop logger</code>
+4. Exit the train
 
 ##Notes
 
