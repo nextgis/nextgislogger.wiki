@@ -4,6 +4,8 @@
 
 2. Download and copy to device's sdcard categories.csv ([msk](https://gist.github.com/simgislab/c176975ef43444c103f8), spb, ekb, kzn, vog). You can use this [script](https://gist.github.com/simgislab/eef8efbf8a76e2d9212e).
 
+3. If it is enabled, turn off "Use linear accelerometer" in Settings.
+
 ##Logging
 
 The log in being written at the background continuosly.
