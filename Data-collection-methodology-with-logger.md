@@ -6,6 +6,8 @@
 
 3. If it is enabled, turn off "Use linear accelerometer" in Settings.
 
+4. If you have leftover logs from previous sessions (4 files), remove them.
+
 ##Logging
 
 The log in being written at the background continuosly.
@@ -52,8 +54,8 @@ Three marks are captured for the start station (2,3,4), three marks for the dest
 
 ##Notes
 
+* Don't turn off the logger until you are at your destination station
 * Logger should be started before the first mark
 * Logger should be stopped after the last mark
-* Data is being collected only while on the train
 
 
