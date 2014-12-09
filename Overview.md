@@ -34,3 +34,14 @@
 
 **Notes:**
 Logger 1 uses "ServiceLog" as Name and empty string ("") as ID.
+
+** device_info.txt **
+
+* Manufacturer
+* Brand
+* Model
+* Product
+* Android version
+* API version
+* Kernel version
+* Radio firmware version
