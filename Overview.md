@@ -1,6 +1,4 @@
-**GSM/3G log structure**
-
-currently unstable
+**Cell (GSM/3G) log structure**
 
 * ID - category ID from categories file ([more](https://github.com/nextgis/gsm_logger/issues/3)).
 * Name - category name from categories file ([more](https://github.com/nextgis/gsm_logger/issues/3)), otherwise manually inputed name
@@ -14,18 +12,25 @@ currently unstable
 * LAC - Location Area Code ([more](http://en.wikipedia.org/wiki/Mobility_management#Location_area)). Example: 380433
 * CID - Cell ID ([more](http://en.wikipedia.org/wiki/Cell_ID)). Example: 5599
 * PSC - Primary Scrambling Code for 3G network. Correct values: 0..511. Example: 145
-* RSSI - Received signal strength indication or simply signal power ([more](http://en.wikipedia.org/wiki/Received_signal_strength_indication)). Example: -93
+* Power - [RSSI](http://en.wikipedia.org/wiki/Received_signal_strength_indication) for 2G / [RSCP](http://en.wikipedia.org/wiki/Received_signal_code_power) for 3G - signal power. Example: -93
 
-**Accelerometer log structure**
+**Sensor log structure**
 
 * ID - category ID from categories file ([more](https://github.com/nextgis/gsm_logger/issues/3)).
 * Name - category name from categories file ([more](https://github.com/nextgis/gsm_logger/issues/3)), otherwise manually inputed name
 * User - identification string from preferences ([issue #6](https://github.com/nextgis/gsm_logger/issues/6)).
 * TimeStamp - unix timestamp (convert with [this](http://www.epochconverter.com)). Not unique. Example: 1409513090236
 * Type - "Raw" if accelerometer sensor used, "Linear" if linear accelerometer used (if device has one)
-* X - acceleration by X-axis in m/s2
-* Y - acceleration by Y-axis in m/s2
-* Z - acceleration by Z-axis in m/s2
+* Accel_X - acceleration by X-axis in m/s2
+* Accel_Y - acceleration by Y-axis in m/s2
+* Accel_Z - acceleration by Z-axis in m/s2
+* Azimuth - angle between the magnetic north direction and the Y-axis, around the Z-axis (0 to 359). 0=North, 90=East, 180=South, 270=West
+* Pitch - rotation around X-axis (-180 to 180), with positive values when the Z-axis moves toward the Y-axis.
+* Roll - rotation around the X-axis (-90 to 90) increasing as the device moves clockwise
+* Magnetic - measure the ambient magnetic field in the X, Y and Z axis. Value in micro-Tesla (uT).
+* Gyro_X - Angular speed around the X-axis in radians/second
+* Gyro_Y - Angular speed around the Y-axis in radians/second
+* Gyro_Z - Angular speed around the Z-axis in radians/second
 
 * Notes: *
-Logger 1 uses "ServiceLog" as Name and null as ID.
+Logger 1 uses "ServiceLog" as Name and empty string ("") as ID.
