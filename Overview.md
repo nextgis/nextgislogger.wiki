@@ -32,5 +32,5 @@
 * Gyro_Y - Angular speed around the Y-axis in radians/second
 * Gyro_Z - Angular speed around the Z-axis in radians/second
 
-* Notes: *
+**Notes:**
 Logger 1 uses "ServiceLog" as Name and empty string ("") as ID.
