@@ -32,10 +32,7 @@
 * Gyro_Y - Angular speed around the Y-axis in radians/second
 * Gyro_Z - Angular speed around the Z-axis in radians/second
 
-**Notes:**
-Logger 1 uses "ServiceLog" as Name and empty string ("") as ID.
-
-** device_info.txt **
+**device_info.txt**
 
 * Manufacturer
 * Brand
@@ -45,3 +42,6 @@ Logger 1 uses "ServiceLog" as Name and empty string ("") as ID.
 * API version
 * Kernel version
 * Radio firmware version
+
+**Notes:**
+* Logger 1 uses "ServiceLog" as Name and empty string ("") as ID.
