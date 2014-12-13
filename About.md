@@ -13,6 +13,8 @@ These two loggers can work separately (either Logger 1 or Logger 2) or in parall
     * "Start/Stop logging" button for Logger 1. Clicking starts or stops writing the Log 1. Logger can't be started until at least one session is opened.
     * "Markers mode" button for Logger 2. Clicking button opens markers activity. Activity can't be started until at least one session is opened.
     * Text fields for summary and information.
+    * Menu "Share logs...". Shares selected logs in various applications.
+    * Menu "Delete logs...". Deletes selected logs from device.
 
 + Markers Activity:
     * Edit text field in action bar. Entering text filters names from categories file or shows entered text.
@@ -40,7 +42,7 @@ All sessions directories are located in default external storage in "nextgis_log
 * Logger 2 produces Log 2 called "cell_time_mark.csv" with Network info and "sensor_time_mark.csv" with Sensors info.
 
 ####Field structure:
-[See log structure](https://github.com/nextgis/gsm_logger/wiki/Overview)
+[See log structure](https://github.com/nextgis/nextgislogger/wiki/Data-structures)
 
 ####Notes:
 * Log 2 can have timestamps that are misaligned with Log 1 timestamps.
