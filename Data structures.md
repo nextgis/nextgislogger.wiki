@@ -42,6 +42,8 @@
 * API version
 * Kernel version
 * Radio firmware version
+* Logger version name
+* Logger version code
 
 **Notes:**
 * Logger 1 uses "ServiceLog" as Name and empty string ("") as ID.
