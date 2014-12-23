@@ -9,16 +9,23 @@ These two loggers can work separately (either Logger 1 or Logger 2) or in parall
 
 ####GUI:
 + Main Activity:
-    * "Open/Close session" button for new session. Clicking creates new directory with specified name and saves all data to it. Current session can't be closed until logger is stopped.
-    * "Start/Stop logging" button for Logger 1. Clicking starts or stops writing the Log 1. Logger can't be started until at least one session is opened.
-    * "Markers mode" button for Logger 2. Clicking button opens markers activity. Activity can't be started until at least one session is opened.
+    * Sessions
+        * "Open/Close" button for new session. Clicking creates new directory with specified name and saves all data to it. Current session can't be closed until logger is stopped.
+        * Manage. Opens sessions screen. See below.
+    * Modes
+        * "Start/Stop logging" button for Logger 1. Clicking starts or stops writing the Log 1. Logger can't be started until at least one session is opened.
+        * "Markers" button for Logger 2. Clicking button opens markers activity. Activity can't be started until at least one session is opened.
     * Text fields for summary and information.
-    * Menu "Share logs...". Shares selected logs in various applications.
-    * Menu "Delete logs...". Deletes selected logs from device.
 
 + Markers Activity:
     * Edit text field in action bar. Entering text filters names from categories file or shows entered text.
     * Items in ListView. Clicking on item saves mark to Log 2.
+
++ Sessions Activity:
+    * List of checkable sessions
+    * Select all. Selects / deselects all sessions.
+    * Share action. Shares selected sessions in various applications.
+    * Delete action. Deletes selected sessions from device.
 
 ####Settings:
 * Main:
@@ -27,6 +34,7 @@ These two loggers can work separately (either Logger 1 or Logger 2) or in parall
     * Use categories file - use presets for mark names from file ([more](https://github.com/nextgis/nextgislogger/issues/3))
     * Load mark name presets from file... - select path to load categories file from
     * Try use API 17+ to find nearby cells - use new method from API 17 to get all cells around. It includes correct MNC/MCC for all cells.
+    * Keep screen on - Keeps Markers screen on.
 * Sensors:
     * Enable accelerometer data - enable accelerometer data to logging
     * Use linear accelerometer - use linear accelerometer sensor instead default (available if device has one)
