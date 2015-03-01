@@ -31,6 +31,12 @@
 * Gyro_X - Angular speed around the X-axis in radians/second
 * Gyro_Y - Angular speed around the Y-axis in radians/second
 * Gyro_Z - Angular speed around the Z-axis in radians/second
+* GPS_Lat - Latitude, in degrees
+* GPS_Lon - Longitude, in degrees
+* GPS_Alt - Altitude above the WGS 84 reference ellipsoid, in meters
+* GPS_Accuracy - GPS fix accuracy as the radius of 68% confidence, in meters
+* GPS_Speed - Speed, in meters/second
+* GPS_Bearing - Bearing is the horizontal direction of travel of this device, and is not related to the device orientation, in degrees.
 
 **device_info.txt**
 
