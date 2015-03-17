@@ -13,4 +13,4 @@ These two loggers can work separately (either Logger 1 or Logger 2) or in parall
 * Both loggers have aligned timestamps between network data and sensors data.
 
 ####Authors
-Project started by @NikitaFeodonit and currently maintained by @4eRTuk. Visit [website](http://nextgis.com) for more info or you can ask your questions by [email](mailto:info@nextgis.com).
+Project started by [Nikita Kirin](https://github.com/NikitaFeodonit) and currently maintained by [Stanislav Petriakov](https://github.com/4eRTuk). Visit [website](http://nextgis.com) for more info or you can ask your questions by [email](mailto:info@nextgis.com).
