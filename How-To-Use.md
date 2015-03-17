@@ -7,8 +7,6 @@ You can install latest NextGIS Logger version from [Google Play](https://play.go
 ####GUI
 After installation shortcut will be created in launcher and you can start using NextGIS Logger. There are 3 basic screens/activities:
 
-[[http://4ert.biz/public_images/logger_main.jpg | height = 480px]]    [[http://4ert.biz/public_images/logger_marks.jpg | height = 480px]]    [[http://4ert.biz/public_images/logger_sessions.jpg | height = 480px]]
-
 + Main Activity:
     * Sessions
         * "Open/Close" button for new session. Clicking creates new directory with specified name and saves all data to it. Current session can't be closed until logger is stopped.
@@ -18,15 +16,23 @@ After installation shortcut will be created in launcher and you can start using 
         * "Markers" button for Logger 2. Clicking button opens markers activity. Activity can't be started until at least one session is opened.
     * Text fields for summary and information.
 
+[[http://4ert.biz/public_images/logger_main.jpg | height = 480px]]
+
+
 + Markers Activity:
     * Edit text field in action bar. Entering text filters names from categories file or shows entered text.
     * Items in ListView. Clicking on item saves mark to Log 2.
+
+[[http://4ert.biz/public_images/logger_marks.jpg | height = 480px]]
+
 
 + Sessions Activity:
     * List of checkable sessions
     * Select all. Selects / deselects all sessions.
     * Share action. Shares selected sessions in various applications.
     * Delete action. Deletes selected sessions from device.
+
+[[http://4ert.biz/public_images/logger_sessions.jpg | height = 480px]]
 
 ####Settings
 * Main:
