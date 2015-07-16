@@ -20,10 +20,12 @@ After installation shortcut will be created in launcher and you can start using 
 
 
 + Markers Activity:
-    * Edit text field in action bar. Entering text filters names from categories file or shows entered text.
+    * Search view in action bar. Entering text filters names from categories file.
+    * Plus button popups dialog to add new mark with ID and name.
+    * Bluetooth button shows external sensors are disconnected.
     * Items in ListView. Clicking on item saves mark to Log 2.
 
-[[http://4ert.biz/public_images/logger_marks.jpg | height = 480px]]
+[[http://4ert.biz/public_images/logger_marks.png | height = 480px]]
 
 
 + Sessions Activity:
@@ -38,20 +40,26 @@ After installation shortcut will be created in launcher and you can start using 
 * Main:
     * Identification string (optional) - input your firstname or lastname or whatever you need to assign records in log with it
     * Set period - choose logging period in seconds
-    * Use categories file - use presets for mark names from file ([more](https://github.com/nextgis/nextgislogger/issues/3))
-    * Load mark name presets from file... - select path to load categories file from
     * Try use API 17+ to find nearby cells - use new method from API 17 to get all cells around. It includes correct MNC/MCC for all cells.
     * Keep screen on - Keeps Markers screen on.
+* Marks:
+    * Load mark name presets from file... - select path to load categories file from
+    * Use vol +/- buttons - save previous/next mark from list just by volume buttons!
 * Sensors:
+    * GPS - enable GPS data
     * Accelerometer - enable accelerometer data to logging
     * Linear accelerometer - use linear accelerometer sensor instead default (available if device has one)
     * Magnetometer - enable magnetometer data to logging
     * Orientation - enable orientation data to logging
     * Gyroscope - enable gyroscope data to logging
+    * Audio (mic) - enable audio data (from microphone)
+* Sensors:
+    * Enable external data - enable Arduino sensors
+    * Select Bluetooth paired device - select Arduino device with bluetooth to pair
 
 ####Results
 All logs are located in each session's directory, called as in new session dialog prompted.
 All sessions directories are located in default external storage in "nextgis_logger" directory.
 * device_info.txt created when new session is opened. It's file with info about device.
-* Logger 1 produces Log 1 called "cell_time_log.csv" with Network info and "sensor_time_log.csv" with Sensors info.
-* Logger 2 produces Log 2 called "cell_time_mark.csv" with Network info and "sensor_time_mark.csv" with Sensors info.
+* Logger 1 produces Log 1 called "cell_time_log.csv" with Network info, "sensor_time_log.csv" with Sensors info, "external_time_log.csv" with external data.
+* Logger 2 produces Log 2 called "cell_time_mark.csv" with Network info, "sensor_time_mark.csv" with Sensors info, "external_time_mark.csv" with external data.
