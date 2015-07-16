@@ -13,4 +13,4 @@ These two modes can work separately (either Logger 1 or Logger 2) or in parallel
 * All data logs have aligned timestamps (between network, sensors and external data).
 
 ####Authors
-Project started by [Nikita Kirin](https://github.com/NikitaFeodonit) and currently maintained by [Stanislav Petriakov](https://github.com/4eRTuk). Visit [website](http://nextgis.com) for more info or you can ask your questions by [email](mailto:info@nextgis.com).
+Project started by [Nikita Kirin](https://github.com/NikitaFeodonit) and currently maintained by [Stanislav Petriakov](https://github.com/4eRTuk). Visit [website](http://nextgis.com/nextgis-logger) for more info or you can ask your questions by [email](mailto:info@nextgis.com).
