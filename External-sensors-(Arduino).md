@@ -1,0 +1,1 @@
+With NextGIS Logger getting data from Arduino's sensors is simple.
