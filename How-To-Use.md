@@ -48,7 +48,7 @@ After installation shortcut will be created in launcher and you can start using 
 * Sensors:
     * GPS - enable GPS data
     * Accelerometer - enable accelerometer data to logging
-    * Linear accelerometer - use linear accelerometer sensor instead default (available if device has one)
+    * Linear accelerometer - enable linear accelerometer data to logging
     * Magnetometer - enable magnetometer data to logging
     * Orientation - enable orientation data to logging
     * Gyroscope - enable gyroscope data to logging
